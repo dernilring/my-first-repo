@@ -1,3 +1,5 @@
-# my awesome project v1
+
+# My Super-Awesome Project 
+
 
 ## test repo for learning the fundamental Git operations
