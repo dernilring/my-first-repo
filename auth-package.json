@@ -1,0 +1,1 @@
+{"name": "auth-app", "dependencies": {"bcrypt": "^5.0.0"}}

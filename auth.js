@@ -1,1 +1,1 @@
-module.exports = { authenticate: () => {} };
+module.exports = { authenticate: () => {}, validate: () => {} };
