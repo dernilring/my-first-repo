@@ -2,13 +2,17 @@
   "name": "my-super-project",
   "version": "1.0.0",
   "description": "A simple Node.js project",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node index.js",
+    "start": "node server.js",
     "test": "echo \"Running tests\"",
-    "dev": "nodemon index.js"
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
   },
   "keywords": [],
   "author": "",
   "license": "ISC"
+
 }
